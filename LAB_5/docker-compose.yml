@@ -1,0 +1,6 @@
+services:
+  nlp-app:
+    build: .
+    ports:
+      - "8501:8501"
+    container_name: nlp-sentence-completion
